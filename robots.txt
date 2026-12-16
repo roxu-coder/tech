@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roxu-coder.github.io/tech/sitemap.xml
